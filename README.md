@@ -9,7 +9,7 @@
 ---
 
 ### Hasil Input Data
-<img width="400" height="3120" alt="Screenshot_20261127_204136" src="https://github.com/user-attachments/assets/a178217c-c4bf-483c-a2b0-18cf13a9810e" />
+<img width="400" alt="Screenshot_20261127_204136" src="https://github.com/user-attachments/assets/a178217c-c4bf-483c-a2b0-18cf13a9810e" />
 
 ---
 
