@@ -1,3 +1,9 @@
 <resources>
     <string name="app_name">prak11_PAM</string>
+    <string name="back">back</string>
+    <string name="nama">Nama Siswa</string>
+    <string name="alamat">Alamat Siswa</string>
+    <string name="telpon">Telpon Siswa</string>
+
+
 </resources>
