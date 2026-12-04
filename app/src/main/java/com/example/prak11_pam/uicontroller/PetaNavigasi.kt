@@ -3,12 +3,16 @@ package com.example.prak11_pam.uicontroller
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
 import androidx.navigation.NavHostController
+import androidx.navigation.NavType
 import androidx.navigation.compose.NavHost
 import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
+import androidx.navigation.navArgument
 import com.example.prak11_pam.uicontroller.route.DestinasiDetail
+import com.example.prak11_pam.uicontroller.route.DestinasiEdit
 import com.example.prak11_pam.uicontroller.route.DestinasiEntry
 import com.example.prak11_pam.uicontroller.route.DestinasiHome
+import com.example.prak11_pam.view.DetailSiswaScreen
 import com.example.prak11_pam.view.EntrySiswaScreen
 import com.example.prak11_pam.view.HomeScreen
 
@@ -40,6 +44,17 @@ fun HostNavigasi(
         }
         composable(DestinasiEntry.route) {
             EntrySiswaScreen(
+                navigateBack = { navController.navigate(DestinasiHome.route) }
+            )
+        }
+        composable(
+            route = DestinasiDetail.routeWithArgs,
+            arguments = listOf(navArgument(DestinasiDetail.itemIdArg) {
+                type = NavType.IntType
+            })
+        ) {
+            DetailSiswaScreen(
+                navigateToEditItem = { navController.navigate("${DestinasiEdit.route}/${it}") },
                 navigateBack = { navController.navigate(DestinasiHome.route) }
             )
         }
