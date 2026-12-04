@@ -13,6 +13,7 @@ import com.example.prak11_pam.uicontroller.route.DestinasiEdit
 import com.example.prak11_pam.uicontroller.route.DestinasiEntry
 import com.example.prak11_pam.uicontroller.route.DestinasiHome
 import com.example.prak11_pam.view.DetailSiswaScreen
+import com.example.prak11_pam.view.EditSiswaScreen
 import com.example.prak11_pam.view.EntrySiswaScreen
 import com.example.prak11_pam.view.HomeScreen
 
@@ -56,6 +57,17 @@ fun HostNavigasi(
             DetailSiswaScreen(
                 navigateToEditItem = { navController.navigate("${DestinasiEdit.route}/${it}") },
                 navigateBack = { navController.navigate(DestinasiHome.route) }
+            )
+        }
+        composable(
+            route = DestinasiEdit.routeWithArgs,
+            arguments = listOf(navArgument(DestinasiEdit.itemIdArg) {
+                type = NavType.IntType
+            })
+        ) {
+            EditSiswaScreen(
+                navigateBack = { navController.navigate(DestinasiHome.route) },
+                onNavigateUp = { navController.navigateUp() }
             )
         }
     }
